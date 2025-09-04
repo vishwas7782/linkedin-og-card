@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "api/*": {
+      "runtime": "@vercel/og",
+      "maxDuration": 10
+    }
+  }
+}
